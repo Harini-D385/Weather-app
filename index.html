@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Weather App</h1>
+      <p class="subtitle">Check real-time weather for any city</p>
+    </header>
+
+    <section class="search">
+      <form id="weather-form">
+        <input id="city-input" type="text" placeholder="Enter city name..." required />
+        <button type="submit">Get Weather</button>
+      </form>
+      <p id="message" class="message"></p>
+    </section>
+
+    <section id="weather" class="weather hidden">
+      <h2 id="city-name"></h2>
+      <div class="weather-info">
+        <img id="weather-icon" alt="Weather icon" />
+        <div>
+          <p id="temperature"></p>
+          <p id="description"></p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <small>Powered by <a href="https://openweathermap.org/" target="_blank">OpenWeatherMap</a></small>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
